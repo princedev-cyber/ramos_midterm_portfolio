@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prince</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<body>
+  <section id="navigation">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top border-bottom border-danger">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-danger" href="#">Prince</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#cover">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#about">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#achievements">Achievements</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#Video">Video</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-bold" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+  </section>
+ 
+  <section id="cover">
+    <img class="cvp" src="p1.png"></img>
+     <div class="c2 justify-content-center ">
+      <h1>hello</h1>
+
+    </div>
+    <div class="covertext" >
+      <h1>Welcome to my portfolio</h1>
+      <h3>Hi there! I am <span>Prince Ramos</span></h3>
+    </div>
+
+   
+  </section>
+  <!--Dito nag lagay ako ng carousel for about me-->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <div id="aboutCarousel" class="carousel slide shadow rounded" data-bs-ride="carousel">
+            <div class="carousel-inner rounded">
+
+              <div class="carousel-item active">
+                <img src="p7.png" class="d-block w-100 rounded" alt="Profile Image 1">
+              </div>
+
+              <div class="carousel-item">
+                <img src="p8.png" class="d-block w-100 rounded" alt="Profile Image 2">
+              </div>
+
+              <div class="carousel-item">
+                <img src="p9.png" class="d-block w-100 rounded" alt="Profile Image 3">
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-8" style="padding: 30px;">
+          <h2 class="fw-bold text-danger border-bottom pb-2 mb-4">About Me</h2>
+
+          <ul class="list-unstyled fs-5">
+            <li class="mb-3">
+              <i class="bi bi-person-fill text-danger"></i>
+              <strong>Full Name:</strong> Prince Ramos
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-calendar-event text-danger"></i>
+              <strong>Birthday:</strong> January 1, 2004
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-geo-alt-fill text-danger"></i>
+              <strong>Birthplace:</strong> Cavite, Philippines
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-person-hearts text-danger"></i>
+              <strong>Mother’s Name:</strong> Maria Ramos
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-person-badge text-danger"></i>
+              <strong>Father’s Name:</strong> Juan Ramos
+            </li>
+            <li class="mb-3">
+              <i class="bi bi-house-door-fill text-danger"></i>
+              <strong>Province:</strong> Cavite
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Dito nag lagay ako ng card for may achievements-->
+  <section id="achievements" class="py-5" style="background-color: white;">
+    <div class="container">
+      <h2 class="fw-bold text-danger border-bottom pb-2 mb-5 text-center">My Achievements</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-light shadow h-100" style="width: 18rem;">
+            <img src="p4.png" class="card-img-top" alt="Elementary Achievement">
+            <div class="card-body">
+              <h5 class="card-title text-danger">Elementary</h5>
+              <p class="card-text">
+                Completed my elementary education with consistent honors,
+                active participation in school programs, and a solid academic foundation.
+              </p>
+              <a href="#" class="btn btn-danger">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-light shadow h-100" style="width: 18rem;">
+            <img src="p2.png" class="card-img-top" alt="High School Achievement">
+            <div class="card-body">
+              <h5 class="card-title text-danger">High School</h5>
+              <p class="card-text">
+                Graduated high school with achievements in both academics and sports,
+                especially in track & field as a varsity player representing my school.
+              </p>
+              <a href="#" class="btn btn-danger">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark text-light shadow h-100" style="width: 18rem;">
+            <img src="p3.png" class="card-img-top" alt="College Achievement">
+            <div class="card-body">
+              <h5 class="card-title text-danger">Senior high</h5>
+              <p class="card-text">
+                Currently pursuing my ict- information computer technology.
+                Gaining experience in projects, teamwork, and continuously developing my skills.
+              </p>
+              <a href="#" class="btn btn-danger">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-5">
+    <div class="c1 container">
+      <h2 class="fw-bold text-danger border-bottom pb-2 mb-5 text-center">My Skills</h2>
+
+      <div class="accordion" id="skillsAccordion">
+
+        <div class="accordion-item bg-dark text-light border-danger">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button bg-dark text-danger fw-bold" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseOne">
+              Technical Skills
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#skillsAccordion">
+            <div class="accordion-body">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-dark text-light">Web Development (HTML, CSS, JavaScript, Bootstrap)</li>
+                <li class="list-group-item bg-dark text-light">Programming in C++, Java, Python</li>
+                <li class="list-group-item bg-dark text-light">Database Management (MySQL)</li>
+                <li class="list-group-item bg-dark text-light">Project Collaboration & Documentation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark text-light border-danger">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed bg-dark text-danger fw-bold" type="button"
+              data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              Soft Skills
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+            <div class="accordion-body">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-dark text-light">Strong Communication</li>
+                <li class="list-group-item bg-dark text-light">Teamwork & Leadership</li>
+                <li class="list-group-item bg-dark text-light">Problem-Solving</li>
+                <li class="list-group-item bg-dark text-light">Adaptability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item bg-dark text-light border-danger">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed bg-dark text-danger fw-bold" type="button"
+              data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              Sports Skills
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+            <div class="accordion-body">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-dark text-light">Basketball Player</li>
+                <li class="list-group-item bg-dark text-light">Track & Field Athlete (CvSU Varsity)</li>
+                <li class="list-group-item bg-dark text-light">Jogging & Fitness</li>
+                <li class="list-group-item bg-dark text-light">Discipline & Sportsmanship</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="Video" id="Video">
+    <div class="row justify-content-center">
+      <h3 class="fw-bold">Video</h3>
+      <video width="640" height="360" controls autoplay muted>
+        <source src="v1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+    <section id="resume" class="py-5 bg-light text-center">
+    <div class="container">
+      <h2 class="fw-bold text-danger">Resume</h2>
+
+      <p><strong>Education:</strong> Cavite State University</p>
+      <p><strong>Course:</strong> BS Information Technology</p>
+      <p><strong>Skills:</strong> HTML, CSS, JavaScript, Bootstrap</p>
+
+      <button class="btn btn-danger" onclick="alert('Downloading CV...')">
+        Download CV
+      </button>
+    </div>
+  </section>
+
+  <section id="contact" class="Contact">
+    <div class="container">
+      <h2 class=" fw-bold mb-4">Contact Me</h2>
+
+      <div class="row justify-content-center">
+
+        <div class="col-md-8">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email"
+                data-bs-toggle="tooltip" data-bs-placement="right" title="pls don't forget a @">
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Write your message"></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary px-4">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light text-center py-4 mt-5 border-top border-danger">
+    <div class="container">
+      <p class="mb-1" style="color: white;">&copy; 2025 Prince | All Rights Reserved</p>
+      <p class="mb-2" style="color: white;">Bachelor of Science in Information Technology - CvSU</p>
+
+      <div>
+        <a href="#" class="text-danger mx-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-danger mx-2"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-danger mx-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-danger mx-2"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+  </script>
+s
+  <script src="script.js"></script>
+</body>
+
+</html>
